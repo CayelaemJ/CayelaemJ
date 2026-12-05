@@ -36,6 +36,18 @@ I don't stop at the chart. I trace the source, engineer the pipeline, model the 
 
 ---
 
+## Engineering update · 30 November–5 December 2026
+
+- **Data integration at scale:** engineered separate managed SQL/API, direct change-data and file-based intake contracts. A synthetic streaming rehearsal processed five million records in 1,000-row pages across 200 slices, with bounded checkpoints and resume/failure checks.
+- **Enterprise BI and data quality:** consolidated workspace, semantic reporting, permission, validation and publication changes; disposable PostgreSQL and browser acceptance rehearsals demonstrated rejection of invalid data without losing the prior dashboard version.
+- **Release engineering:** recorded 148 passing focused Node/browser and Vitest checks in a consolidated integration rehearsal, and moved verification toward a self-hosted GitHub Actions runner.
+- **Security and reliability:** engineered distributed Redis attempt budgets, verified-TLS connectivity, bounded health probes, consistent SMTP transport and MFA-protected administration. Dedicated Redis and SMTP suites recorded 16 and 21 passing checks respectively.
+- **Education product engineering:** continued CABO Learning Hub's usability, privacy-by-design and early-intervention planning for South Africa and Botswana, with human oversight of AI-assisted assessment.
+
+<sub>Measurements are from synthetic fixtures and focused engineering verification, not customer throughput, production service-level claims or a claim of completed institutional rollout. The work is included regardless of its release branch; live activation requires its own acceptance checks.</sub>
+
+---
+
 ## The work
 
 <table>

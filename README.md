@@ -6,7 +6,7 @@
 <a href="https://www.linkedin.com/in/cayelaem-jantjies-000b45144/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-182F3D?style=for-the-badge&logo=linkedin&logoColor=83E1D0" alt="Connect on LinkedIn" /></a>
 <a href="mailto:cay.jantjies1703@gmail.com"><img src="https://img.shields.io/badge/LET'S_BUILD-182F3D?style=for-the-badge&logo=gmail&logoColor=F7CF80" alt="Contact Cayelaem" /></a>
 
-### DATA ENGINEERING  ·  FULL-STACK SYSTEMS  ·  ANALYTICS  ·  APPLIED AI
+### DATA & PLATFORM ENGINEERING  ·  FULL-STACK SYSTEMS  ·  ANALYTICS  ·  APPLIED AI
 
 **Johannesburg, South Africa** · 3+ years building across banking, FMCG, media, manufacturing, agriculture and social impact
 
@@ -33,6 +33,18 @@ I don't stop at the chart. I trace the source, engineer the pipeline, model the 
 <p align="center">
   <img src="./assets/system-map.svg" width="96%" alt="My engineering loop: source data flows through trusted transformation into applications, dashboards and AI, with security and operations around every layer." />
 </p>
+
+---
+
+## Engineering update · 16 December 2026
+
+- **Reliable data ingestion:** implemented guarded initial MySQL baseline onboarding, explicit authorisation, per-feed checkpoints, empty-source confirmation and retry recovery. Added regression contracts and bounded connection diagnostics; live baseline and CDC acceptance remain separate gates.
+- **Cloud and platform engineering:** hardened Railway HTTPS reverse-proxy origin validation, private Redis startup boundaries and migration verification. Extended deployment work to Azure Container Apps and rehearsed a local Docker/Caddy deployment; full Azure feature parity remains under validation.
+- **Cross-product DevSecOps:** added independent CircleCI security scanning and guarded OWASP ZAP staging checks across HR and financial prototypes, with pre-merge scanning and pinned Trivy tooling.
+- **Financial application security:** implemented rate limits for bank imports and reconciliation writes, strict browser-origin validation, fail-closed credential verification and calendar-date validation.
+- **Architecture and governance:** documented HR and financial system architecture, and developed consent-scoped learner information sharing and AI provider resilience in the education prototype.
+
+<sub>Implementation evidence: [data ingestion](https://github.com/CayelaemJ/NewChanges/commit/477d6a2ccf37415c9d2d5a76cbff756d2dfe39c9), [HR security](https://github.com/CayelaemJ/HR-Software/commit/b09ebb7eb2989c8e96055484094d752ab6d79826), [financial security](https://github.com/CayelaemJ/Accounting-Audit-And-Analytics-Software/commit/02e287a557a60f8223d95365ea345721ff95bf12). Implementation is not a claim of production certification.</sub>
 
 ---
 
